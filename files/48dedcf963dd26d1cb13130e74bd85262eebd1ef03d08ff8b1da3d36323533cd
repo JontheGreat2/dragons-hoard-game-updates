@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1d1612">
+<meta name="claude:search" content="Dragon's Hoard, an idle game with a 3D dragon that grows through nine forms, a skill tree and tributaries whose terms you set.">
+<title>Dragon's Hoard</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <main id="scroll">
+    <div id="left">
+      <section id="stage" aria-label="The dragon on its hoard">
+        <canvas id="gl"></canvas>
+        <canvas id="land" hidden></canvas>
+        <div id="lands" aria-hidden="true" hidden></div>
+        <div id="floats" aria-hidden="true"></div>
+        <button id="gem" type="button" aria-label="Pick up the gem" hidden><i></i></button>
+        <p id="digsay" role="status" hidden></p>
+        <button id="dig" type="button" class="cell free" data-act="delve" hidden></button>
+      </section>
+      <section id="strip" aria-label="Your gold">
+        <div class="total"><b id="gold">0</b><span><span id="rate">0</span> a second</span></div>
+        <div id="acts"></div>
+        <div class="sleep"><p id="sleepTxt"></p><p id="drop"></p><div id="sleepBar"><i id="sleepFill"></i><i id="notch" hidden></i></div></div>
+      </section>
+    </div>
+    <div id="view"></div>
+  </main>
+  <div id="notice" role="status" hidden></div>
+  <div id="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div id="answer" role="status" hidden></div>
+  <nav id="tabs" aria-label="Rooms"></nav>
+</div>
+<div id="owed" aria-hidden="true" hidden></div>
+<div id="modal" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
